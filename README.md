@@ -24,7 +24,7 @@
 - Créer un générateur de post LinkedIn assisté par IA en local
 - Créer une application de reconnaissance d'oeuvre d'art en locale 
 - Partager mes travaux pratiques pour montrer mon apprentissage
-- Néttoyer et rendre mes repos plus présentables 😅
+- Nettoyer et rendre mes repos plus présentables 😅
 - Explorer Windows AI Foundry  
 
 ---
