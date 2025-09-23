@@ -1,34 +1,34 @@
-# 👋 Salut, je suis @leviathe
+# 👋 Hi, I’m @leviathe  
 
-🎓 Étudiant en SCIA à EPITA
-💻 Intéressé par les nouvelles techs, les océans et l'espace
-🚀 J’explore les outils d'**IA** et renforce mon python
-
----
-
-## 🔧 Compétences de base
-
-- Langages : C/C++, Python, Java  
-- Outils : Git, Linux, IntelliJ, Jupyter Notebook, NumPy, Pandas, Keras, Scikit-learn, Docker
+🎓 Student in **SCIA (Cognitive Science & Artificial Intelligence)** at EPITA  
+💻 Passionate about emerging technologies, the ocean, and space exploration  
+🚀 Exploring **AI tools** and strengthening my Python skills  
 
 ---
 
-## 🌱 En ce moment
-- J’améliore ma connaissances sur les différentes bibliothèques d'IA (Tensorflow (en profondeur), Langchain)
-- Je travaille sur **Typescript, HTML, CSS** et **React** pour faire mon propre site web
-- J'apprends ROS2
+## 🔧 Core Skills  
+
+- **Languages:** C/C++, Python, Java  
+- **Tools & Frameworks:** Git, Linux, IntelliJ, Jupyter Notebook, NumPy, Pandas, Keras, Scikit-learn, Docker  
 
 ---
 
-## 🎯 Prochains objectifs
-- Créer un générateur de post LinkedIn assisté par IA en local
-- Créer une application de reconnaissance d'oeuvre d'art en locale 
-- Partager mes travaux pratiques pour montrer mon apprentissage
-- Nettoyer et rendre mes repos plus présentables 😅
-- Explorer Windows AI Foundry  
+## 🌱 Currently Learning  
+- Deepening knowledge of **AI libraries** (TensorFlow in depth, LangChain)  
+- Building my own website with **TypeScript, HTML, CSS, React**  
+- Exploring **ROS2** for robotics  
 
 ---
 
-## 🤝 Me contacter
-📫 [Soon]  
-💼 [LinkedIn](https://www.linkedin.com/in/paul-pazart/)
+## 🎯 Next Goals  
+- Build a **local AI-powered LinkedIn post generator**  
+- Develop a **local art recognition app**  
+- Share practical projects to showcase my learning journey  
+- Clean up and improve the presentation of my repositories  
+- Experiment with **Windows AI Foundry**  
+
+---
+
+## 🤝 Let’s Connect  
+📫 [Coming soon]  
+💼 [LinkedIn](https://www.linkedin.com/in/paul-pazart/)  
