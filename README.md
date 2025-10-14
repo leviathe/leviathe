@@ -1,4 +1,4 @@
-# 👋 Hi, I’m leviathe  
+# 👋 Hi, I’m Paul (@leviathe)  
 
 🎓 Student in **SCIA (Cognitive Science & Artificial Intelligence)** at EPITA  
 💻 Passionate about emerging technologies, the ocean, and space exploration  
@@ -9,7 +9,7 @@
 ## 🔧 Core Skills  
 
 - **Languages:** C/C++, Python, Java  
-- **Tools & Frameworks:** Git, Linux, IntelliJ, Jupyter Notebook, NumPy, Pandas, Keras, Scikit-learn, Docker 
+- **Tools & Frameworks:** Docker, HuggingFace, Jupyter Notebook, Keras, LaTeX,MLFlow,  NumPy, Pandas, PyTorch, Scikit-learn, Tensoflow
 
 ---
 
@@ -31,5 +31,4 @@
 ---
 
 ## 🤝 Let’s Connect  
-📫 [Coming soon]  
 💼 [LinkedIn](https://www.linkedin.com/in/paul-pazart/)  
