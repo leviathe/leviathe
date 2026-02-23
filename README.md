@@ -73,16 +73,16 @@
 - Deepening my Pytorch understanding
 - Building my own website with **TypeScript, HTML, CSS, React**  
 - Exploring **ROS2** for robotics
-- Develop an **art recognition app** on device 
+- Dicover smolagents
 
 ---
 
 ## 🎯 Next Goals  
-- Build a **local AI-powered LinkedIn post generator**
-- Deepening knowledge of **AI libraries** (TensorFlow & HuggingFace in depth, LangChain)  
-- Share practical projects to showcase my learning journey  
+- Deepening knowledge of **AI libraries** (TensorFlow, HuggingFace in depth, LangChain, Gymnasium)
+- Discover libraries such as MuJoCo, DEAP, Auto-Sklearn
+- Share practical projects from my last semester  
 - Clean up and improve the presentation of my repositories  
-- Experiment with **Windows AI Foundry**  
+- Experiment with **Windows AI Foundry**
 
 ---
 
