@@ -1,90 +1,82 @@
-# 👋 Hi, I’m Paul (@leviathe)  
+# paul
 
-🎓 Student in **SCIA (Cognitive Science & Artificial Intelligence)** at EPITA  
-💻 Passionate about emerging technologies, the ocean, and space exploration  
-🚀 Exploring **AI tools** and strengthening my Python skills  
+![version 6.0](https://img.shields.io/badge/version-6.0-ff5833?style=flat-square&labelColor=000)
+![build passing](https://img.shields.io/badge/build-passing-ff5833?style=flat-square&labelColor=000)
+![robots beta](https://img.shields.io/badge/robots-beta-ff5833?style=flat-square&labelColor=000)
 
----
+Paul Pazart, an AI engineer for computer vision. Support for robots is in beta.
 
-## 🔧 Core Skills  
+## Features
 
-- **Main Languages:**
+- **Sees.** Finds, counts and follows things in pictures and videos.
+- **Learns.** Trains neural networks from scratch, or starts from someone else's when that is wiser.
+- **Explains.** Tested on students, in C and in Rust.
+- **Moves.** Expected in 2028, with the master's degree.
 
-  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-  ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-  ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-  ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-  
-- **AI & Data Science Stack**
+## Installation
 
-  ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-  ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-  ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-  ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+There is only one copy, and it does not fork. [Ask for it on LinkedIn](https://www.linkedin.com/in/paul-pazart/).
 
-  ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-  ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-  ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-  ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+## Demo
 
-  ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
+[leviathe.github.io](https://leviathe.github.io/). Nothing to install, four robots to drive.
 
+## Examples
 
-- **Tools**
+| Input | Output | Source |
+| --- | --- | --- |
+| A street full of people | The same number on the same person, most of the way | [ml-tracking](https://github.com/leviathe/ml-tracking) |
+| A ship, in 32 × 32 pixels | One of 13 types, right 79% of the time | [kaggle-navire-2025](https://github.com/leviathe/kaggle-navire-2025) |
+| Everything you watched | What you will watch instead of sleeping | [recommender-system](https://github.com/leviathe/recommender-system-final-project) |
+| A shell command | The same answer as Bash, in 405 tests out of 412 | [42sh](https://github.com/leviathe/42sh) |
+| A photo of a sudoku | A free afternoon | [ocr](https://github.com/leviathe/ocr) |
 
-  ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-  ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-  ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+## Compatibility
 
-  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-  ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+| | |
+| --- | --- |
+| Native | Python, C |
+| Fully supported | PyTorch, TensorFlow, Keras, Transformers, scikit-learn, NumPy, pandas |
+| Supported | C++, Java, Docker, Git, Linux, Playwright, Cypress, MLflow, LaTeX |
+| Works after a short warm-up | Rust, C#, OCaml, Scala, R, TypeScript, React, PostgreSQL, Azure |
 
-  ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+## Changelog
 
-- **Practical Experience**
+**6.0** (2026, current)
+- Added mechatronics, at UTC in Compiègne.
 
-  ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-  ![OCaml](https://img.shields.io/badge/OCaml-%23E98407.svg?style=for-the-badge&logo=ocaml&logoColor=white)
-  ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+**5.1** (July 2026)
+- Read survey answers at the Assemblée nationale hackathon, so that nobody else had to.
 
-  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-  ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-  ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**5.0** (2026)
+- Added corals: their weight and health, from pictures. Internship at Aubay.
 
-  ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-  ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+**4.1** (November 2025)
+- Won a challenge at the Drone Defense Hackathon in Paris.
 
-  ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-  ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white)
-  ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-  
+**4.0** (2024)
+- Started finding other people's bugs for a living. QA engineer at Papernest.
 
-- **Known OS**
+**3.0** (2023)
+- Added teaching. Students now know what a pointer is, or say they do. EPITA.
 
-  ![NixOS](https://img.shields.io/badge/NIXOS-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)
-  ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-  ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+**1.0** (2021)
+- First release. Engineering degree in artificial intelligence, at EPITA.
 
----
+<details>
+<summary>What happened to 2.0?</summary>
+<br>
 
-## 🌱 Currently Learning
-- Deepening my Pytorch understanding
-- Building my own website with **TypeScript, HTML, CSS, React**  
-- Exploring **ROS2** for robotics
-- Dicover smolagents
+It was spent on a sudoku.
 
----
+</details>
 
-## 🎯 Next Goals  
-- Deepening knowledge of **AI libraries** (TensorFlow, HuggingFace in depth, LangChain, Gymnasium)
-- Discover libraries such as MuJoCo, DEAP, Auto-Sklearn
-- Share practical projects from my last semester  
-- Clean up and improve the presentation of my repositories  
-- Experiment with **Windows AI Foundry**
+## Known issues
 
----
+- Drifts towards the ocean, or space, when left unattended.
+- Has been teaching a program to play Breakout. It is still learning. No release date.
+- Says "small side project". See Demo.
 
-## 🤝 Let’s Connect  
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-pazart/)
+## Licence
+
+The code is open. Paul is not, but messages do get an answer.
