@@ -55,7 +55,7 @@ There is only one copy, and it does not fork. [Ask for it on LinkedIn](https://w
 - Won a challenge at the Drone Defense Hackathon in Paris.
 
 **4.0** (2024)
-- Started finding other people's bugs for a living. QA engineer at Papernest.
+- Started finding other people's bugs for a living. QA engineering internship at Papernest.
 
 **3.0** (2023)
 - Added teaching. Students now know what a pointer is, or say they do. EPITA.
