@@ -1,4 +1,4 @@
-# paul
+# Paul
 
 ![version 6.0](https://img.shields.io/badge/version-6.0-ff5833?style=flat-square&labelColor=000)
 ![build passing](https://img.shields.io/badge/build-passing-ff5833?style=flat-square&labelColor=000)
